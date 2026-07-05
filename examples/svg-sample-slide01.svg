@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+<defs><style>
+  :root {
+    --c-primary:    #708FA3;
+    --c-primary-dk: #465E6F;
+    --c-primary-lt: #B8CDD8;
+    --c-secondary:  #5A8A9E;
+    --c-accent:     #C08B5C;
+    --c-near-black: #1A1F24;
+    --c-brand-navy: #0A2E5A;
+    --c-dark-gray:  #333940;
+    --c-body:       #3D444B;
+    --c-medium:     #6B7280;
+    --c-light:      #9CA3AF;
+    --c-border:     #D1D5DB;
+    --c-surface:    #F3F5F7;
+    --c-white:      #FFFFFF;
+    --c-success:     #5B8C6F;
+    --c-warning:     #B89535;
+    --c-danger:      #A85555;
+    --c-info:        #5A8A9E;
+    --font-title:   "SimSun","Songti SC",serif;
+    --font-body:    "Microsoft YaHei","PingFang SC",sans-serif;
+    --font-mono:    "Consolas",monospace;
+  }
+</style></defs>
+
+<!-- ═══ SPC-01 封面页 · 中国新能源汽车出海战略 ═══ -->
+
+<!-- 无Chrome · 品牌蓝底全幅沉浸 -->
+<rect width="1280" height="720" fill="#0A2E5A"/>
+
+<!-- ═══ 背景装饰 · 极淡几何线条 ═══ -->
+<line x1="0" y1="360" x2="1280" y2="360" stroke="#708FA3" stroke-opacity="0.06" stroke-width="0.5"/>
+<line x1="640" y1="0" x2="640" y2="720" stroke="#708FA3" stroke-opacity="0.04" stroke-width="0.5"/>
+
+<!-- ═══ 品牌头像区域 ═══ -->
+<!-- 圆形头像占位（personal模式嵌入实际图片） -->
+<circle cx="640" cy="150" r="40" fill="#FFFFFF" fill-opacity="0.12"/>
+
+<!-- ═══ 顶部装饰线 ═══ -->
+<rect x="590" y="200" width="100" height="2" rx="1" fill="#B8CDD8" fill-opacity="0.4"/>
+
+<!-- ═══ 主标题 · 宋体衬线 ═══ -->
+<text x="640" y="260" text-anchor="middle"
+      font-family="SimSun, Songti SC, serif"
+      font-size="52" font-weight="bold" fill="#FFFFFF"
+      letter-spacing="4">中国新能源汽车出海战略</text>
+
+<!-- ═══ 副标题 · 观点区（Viewpoint Zone） ═══ -->
+<!-- SPC-01封面: 副标题即观点，承载"So What" -->
+<text x="640" y="330" text-anchor="middle"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="24" fill="#B8CDD8">从价格出海到品牌出海的窗口期研判</text>
+
+<!-- ═══ 装饰分隔线 ═══ -->
+<line x1="540" y1="370" x2="740" y2="370"
+      stroke="#708FA3" stroke-opacity="0.3" stroke-width="1"/>
+
+<!-- ═══ 作者名 ═══ -->
+<text x="640" y="390" text-anchor="middle"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="16" fill="#FFFFFF">树懒老K AI 研习社</text>
+
+<!-- ═══ 日期/版本 ═══ -->
+<text x="640" y="440" text-anchor="middle"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="14" fill="#B8CDD8">2026年6月 · 战略研判报告</text>
+
+<!-- ═══ 底部品牌信息区 ═══ -->
+<line x1="40" y1="640" x2="1240" y2="640"
+      stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="0.5"/>
+
+<!-- 底部品牌名 -->
+<text x="640" y="670" text-anchor="middle"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="11" fill="#B8CDD8" fill-opacity="0.6"
+      letter-spacing="3">SLOTH DECKSTUDIO</text>
+
+<!-- ═══ 页脚 ═══ -->
+<line x1="40" y1="692" x2="1240" y2="692"
+      stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="0.5"/>
+<text x="40" y="710"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="9" fill="#FFFFFF" fill-opacity="0.4">来源：IEA Global EV Outlook 2025; 中汽协; 乘联会; 企业内部数据</text>
+<text x="1240" y="710" text-anchor="end"
+      font-family="Microsoft YaHei, PingFang SC, sans-serif"
+      font-size="9" fill="#FFFFFF" fill-opacity="0.4">1 / 25</text>
+
+</svg>

@@ -1,0 +1,58 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# 私有文件（绝对不能提交）
+*设计方案*.md
+*评审*.md
+*开发计划*.md
+*参考资料*.md
+*设计文档*.md
+*.private.*
+.env
+credentials.*
+
+# 内部讨论/设计文档（不进入公开仓库）
+docs/DESIGN.md
+docs/DISCUSSION.md
+docs/DISCUSSION-archive.md
+
+# 测试残留
+test_debug.*
+NUL
+.pytest_cache/
+
+# 临时文件
+*.tmp
+*.log
+*.bak
+.backup.*/
+output/
+
+# 内部文档（已迁移至 references/）
+docs/
+
+# 品牌二维码（用户自定义替换）
+assets/brand/wechat-personal-qr.png
+assets/brand/wechat-gongzhonghao-qr.jpg
+
+# 项目工作目录（运行时生成的项目文件，不进入版本控制）
+projects/

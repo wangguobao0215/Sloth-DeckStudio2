@@ -1,0 +1,55 @@
+# =============================================================================
+# 树懒老K AI 研习社 · 品牌资产配置 v3.1.2
+# =============================================================================
+# 核心资产协议：涉及具体品牌时强制执行 5 步硬流程
+#   Step 1: 问（资产清单）
+#   Step 2: 搜官方渠道（.com/brand / .com/press / inline SVG）
+#   Step 3: 下载（三条兜底：svgl API → simpleicons → Google favicon）
+#   Step 4: 验证（分辨率/版权/透明背景/扫码测试）
+#   Step 5: 固化 brand-spec.md
+#
+# 素材质量门槛「5-10-2-8」：
+#   搜 5 轮 → 找 10 个候选 → 选 2 个好的 → 每个 8/10 分以上
+#
+# presence.mode:
+#   personal = 全套品牌露出（头像/Logo/QR码/水印/页脚/签名）
+#   shared   = 仅封面Logo + 封底占位框（适合分享给他人使用）
+#   ghost    = 不渲染品牌素材，但布局保留品牌位
+#
+# theme_adaptation:
+#   auto   = 根据主题token自动适配素材色彩（SVG滤镜）
+#   manual = 用户为每个主题提供适配后的素材
+#   none   = 原始素材不做处理
+# =============================================================================
+
+brand_profile:
+  identity:
+    avatar: "sloth-avatar.png"
+    logo: "sloth-logo.png"
+    brand_name: "树懒老K AI 研习社"
+
+  contact:
+    - type: wechat_personal
+      label: "个人微信"
+      image: "wechat-personal-qr.png"
+    - type: wechat_official
+      label: "公众号"
+      image: "wechat-gongzhonghao-qr.jpg"
+    - type: website
+      label: "个人网站"
+      url: "https://wangguobao0215.github.io/"
+
+  # Brand assets ONLY on SPC-01 (cover) and SPC-02 (back cover)
+  presence:
+    mode: "personal"
+    watermark: false
+    footer_brand: false
+    signature: false
+
+  theme_adaptation: "auto"
+
+  # Archive: where to store final deliverables after each deck is completed
+  # v3.1: DeckStudio Step 7.5 auto-archives to this root directory
+  archive:
+    root: "E:\\10000-Sloth-Old-K\\Sloth-Old-K\\01-Projects\\P-Content\\演讲报告"
+    include_research: true   # also archive research-memo.md alongside PPTX + preview
